@@ -12,13 +12,28 @@
 <h1>QuicDesk Support</h1>
 <p>QuicDesk shows and controls your own Mac from an iPhone or iPad. You need iOS or iPadOS 26 and a Mac with macOS 26, or later.</p>
 
-<h2>Getting started</h2>
-<h3>1. Install QuicDesk Host on your Mac</h3>
-<p><a href="https://github.com/maxim86/quicdesk-app/releases/latest">Download it here</a>, unpack it and move it to Applications. Open it and allow Screen Recording and Accessibility, which macOS asks for: one to show the screen, the other to click and type.</p>
-<h3>2. Pair</h3>
-<p>On the phone tap Scan code and point it at the code in the QuicDesk Host window. You do this once. The code is a key to your Mac, so don't share it.</p>
-<h3>3. Connect</h3>
-<p>Tap Connect. On the same network it works right away. From elsewhere, install a private network such as Tailscale on both.</p>
+<p>It is two apps that work together: <b>QuicDesk</b> on the iPhone or iPad, and <b>QuicDesk Host</b> on the Mac. You need both.</p>
+
+<h2 id="mac">On the Mac: QuicDesk Host</h2>
+<p>Have QuicDesk on your phone already? This is its other half. It's free.</p>
+<ol>
+<li>On the Mac, <a href="https://github.com/maxim86/quicdesk-app/releases/latest">open the download page</a> and click the file that starts with QuicDesk-Host.</li>
+<li>Open the downloaded zip if it didn't unpack by itself, and drag QuicDesk Host to Applications.</li>
+<li>Open it from Applications. macOS asks whether to open an app from the internet: click Open.</li>
+<li>In its window press Grant next to Screen Recording and Accessibility, and turn QuicDesk Host on in the settings that open. One shows the screen, the other clicks and types. If macOS asks to quit and reopen the app, do so.</li>
+</ol>
+<p>Its window now shows a code for your phone. Later you find it under the phone icon in the menu bar.</p>
+<p><b>To update it:</b> quit it from the menu bar icon, download it again, and replace the one in Applications.</p>
+
+<h2 id="iphone">On the iPhone or iPad: QuicDesk</h2>
+<p>Have QuicDesk Host on your Mac already? This is its other half.</p>
+<p>QuicDesk is not in the App Store yet. The link will be here as soon as it is.</p>
+
+<h2>Connect the two</h2>
+<ol>
+<li>On the phone tap Scan the code and point it at the code in the QuicDesk Host window. You do this once. The code is a key to your Mac, so don't share it.</li>
+<li>Tap Connect. On the same network it works right away. From elsewhere, install a private network such as Tailscale on both.</li>
+</ol>
 
 <h2>Problems</h2>
 <h3>The phone can't find the Mac.</h3>
@@ -28,7 +43,9 @@
 
 <h2>Calls on the Mac</h2>
 <h3>How do I use the phone's microphone and camera?</h3>
-<p>Press Install in QuicDesk Host for each, turn them on in the phone's QuicDesk settings, and choose QuicDesk Microphone and QuicDesk Camera in the app you call with. The camera works only while QuicDesk is open on the phone's screen.</p>
+<p>Press Install in QuicDesk Host for each and follow what macOS asks. Then turn them on in the phone's QuicDesk settings, and choose QuicDesk Microphone and QuicDesk Camera in the app you call with. The camera works only while QuicDesk is open on the phone's screen.</p>
+<h3>I can't hear the other person on the phone.</h3>
+<p>In QuicDesk Host press Install, or Update, under the phone's microphone and speaker, and allow Microphone when macOS asks. QuicDesk Host needs it to pass the call's sound on. In the phone's QuicDesk settings turn on both Play the Mac's sound here and Silence the Mac meanwhile. If it stays silent, set the speaker in the calling app to the system's default.</p>
 <h3>FaceTime shows a black picture.</h3>
 <p>Quit FaceTime and open it again. If that doesn't help, restart the Mac.</p>
 
