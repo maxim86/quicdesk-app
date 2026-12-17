@@ -3,16 +3,21 @@
 <channel>
 <title>QuicDesk Host</title>
 <item>
-<title>1.8.1</title>
-<pubDate>Thu, 17 Dec 2026 19:41:56 -0000</pubDate>
-<sparkle:version>202612171940</sparkle:version>
-<sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
+<title>1.9</title>
+<pubDate>Thu, 17 Dec 2026 23:05:31 -0000</pubDate>
+<sparkle:version>202612172304</sparkle:version>
+<sparkle:shortVersionString>1.9</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-<description><![CDATA[<h3>Fixed</h3>
+<description><![CDATA[<h3>New</h3>
 <ul>
-<li>Copying a file from the Desktop, Documents or Downloads could stop QuicDesk Host completely, until somebody at the Mac answered macOS's question about that folder.</li>
+<li>QuicDesk on the phone finds this Mac through Tailscale too, under Other Macs. It needs the phone app's version from the same day or later.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Any device that could reach QuicDesk Host over the network could end your session, even without being paired. Now only a paired one can take over.</li>
+<li>A paired Mac could show up as not paired, or not nearby, when the network knew it under a name ending in "(2)".</li>
 </ul>]]></description>
-<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.8.1/QuicDesk-Host-1.8.1-202612171940.zip" length="10343237" type="application/octet-stream" sparkle:edSignature="jrD9t5kLGWjF3toe2ip8DZHaJe1y9T8l/2E0SeYPSsEKVNNxTeWgwNnA51yArWapRA7QbT78jSlR16ha8gDCAQ=="/>
+<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.9/QuicDesk-Host-1.9-202612172304.zip" length="10361962" type="application/octet-stream" sparkle:edSignature="T9hsgMW8oqJN448Mlktr2ZizLDOTJo3FEV8R9sR26jyShPwMjSWNXJUiEw0Fshf2aFVHKAZYtiAdAFIEunytCQ=="/>
 </item>
 </channel>
 </rss>
