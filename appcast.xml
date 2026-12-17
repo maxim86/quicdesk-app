@@ -3,20 +3,16 @@
 <channel>
 <title>QuicDesk Host</title>
 <item>
-<title>1.4</title>
-<pubDate>Thu, 17 Dec 2026 05:16:12 -0000</pubDate>
-<sparkle:version>202612170512</sparkle:version>
-<sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+<title>1.5</title>
+<pubDate>Thu, 17 Dec 2026 05:38:46 -0000</pubDate>
+<sparkle:version>202612170537</sparkle:version>
+<sparkle:shortVersionString>1.5</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-<description><![CDATA[<h3>New</h3>
+<description><![CDATA[<h3>Changed</h3>
 <ul>
-<li>Disconnect from Tailscale without signing out, under Devices. Connecting again doesn't ask you to sign in.</li>
-</ul>
-<h3>Fixed</h3>
-<ul>
-<li>After signing out of Tailscale and in again, the phone reaches this Mac without restarting QuicDesk Host.</li>
+<li>Third-party licenses, under About, have a tab for each library.</li>
 </ul>]]></description>
-<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.4/QuicDesk-Host-1.4-202612170512.zip" length="10072990" type="application/octet-stream" sparkle:edSignature="M5GEcWQDBHF/tDsWIU+lbPhdBn0gAvDm2WJkp3Ll/ne4dfvhpRVKL0CYaa57/rKbJE7geph2gqkoWwo65SuUCw=="/>
+<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.5/QuicDesk-Host-1.5-202612170537.zip" length="10077620" type="application/octet-stream" sparkle:edSignature="G2ZG6svzSQxsbGUvyZ6bKU4wCmY8JoojDsaLCRAT/+FelGcjELw14nuAgn72Eklmh217WSgTcX1NDIw9FCI/BQ=="/>
 </item>
 </channel>
 </rss>
