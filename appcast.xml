@@ -3,17 +3,17 @@
 <channel>
 <title>QuicDesk Host</title>
 <item>
-<title>1.6</title>
-<pubDate>Thu, 17 Dec 2026 08:20:36 -0000</pubDate>
-<sparkle:version>202612170817</sparkle:version>
-<sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+<title>1.7</title>
+<pubDate>Thu, 17 Dec 2026 19:16:22 -0000</pubDate>
+<sparkle:version>202612171913</sparkle:version>
+<sparkle:shortVersionString>1.7</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-<description><![CDATA[<h3>Changed</h3>
+<description><![CDATA[<h3>New</h3>
 <ul>
-<li>On a Mac new to QuicDesk Host, your own devices on the same Apple Account connect without the code from the start. The Mac's key is kept in your iCloud Keychain for that. If you had QuicDesk Host before, your setting stays as it was. It is "Skip the code on my own devices" under Devices.</li>
-<li>The steps for pairing a phone say when you need the code and when you don't.</li>
+<li>Connect from this Mac to another one, under Macs or from the menu bar icon. It opens as one more Space: swipe with three fingers to go there and back. <a href="./#macs">How it works</a></li>
+<li>Shortcuts such as ⌘Tab and ⌘Space go to the other Mac while you are there. Copying and pasting works between the two.</li>
 </ul>]]></description>
-<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.6/QuicDesk-Host-1.6-202612170817.zip" length="10081085" type="application/octet-stream" sparkle:edSignature="Zw8taMn+rR64OtJ8NIzpaBc2i5e4EfWjXQfeKWQMy+lJ/CZ6ITkRAJQon5iQEGVj/YKdQ0Z4cUPlNzhfrk8RCQ=="/>
+<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.7/QuicDesk-Host-1.7-202612171913.zip" length="10297155" type="application/octet-stream" sparkle:edSignature="UsEBTq6jfhQ1npDo/udQoFAHyJ5pG7L0e0T+/JS80Oh4fAluuwh+/Z29Tnq8yrCjGo4nymN58F0+6RTFgW/zCA=="/>
 </item>
 </channel>
 </rss>
