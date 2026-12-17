@@ -3,17 +3,21 @@
 <channel>
 <title>QuicDesk Host</title>
 <item>
-<title>1.7</title>
-<pubDate>Thu, 17 Dec 2026 19:16:22 -0000</pubDate>
-<sparkle:version>202612171913</sparkle:version>
-<sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+<title>1.8</title>
+<pubDate>Thu, 17 Dec 2026 19:34:37 -0000</pubDate>
+<sparkle:version>202612171931</sparkle:version>
+<sparkle:shortVersionString>1.8</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
 <description><![CDATA[<h3>New</h3>
 <ul>
-<li>Connect from this Mac to another one, under Macs or from the menu bar icon. It opens as one more Space: swipe with three fingers to go there and back. <a href="./#macs">How it works</a></li>
-<li>Shortcuts such as ⌘Tab and ⌘Space go to the other Mac while you are there. Copying and pasting works between the two.</li>
+<li>Unlock the other Mac with Touch ID: press the button on its lock screen and type its password once. It stays in this Mac's Keychain. On a Mac without Touch ID, that Mac's own password opens it.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>⌃⌥⌘ did nothing when you had connected from QuicDesk Host's own window.</li>
+<li>The label with the other Mac's name, and the buttons shown while connecting, didn't react to clicks.</li>
 </ul>]]></description>
-<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.7/QuicDesk-Host-1.7-202612171913.zip" length="10297155" type="application/octet-stream" sparkle:edSignature="UsEBTq6jfhQ1npDo/udQoFAHyJ5pG7L0e0T+/JS80Oh4fAluuwh+/Z29Tnq8yrCjGo4nymN58F0+6RTFgW/zCA=="/>
+<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.8/QuicDesk-Host-1.8-202612171931.zip" length="10339413" type="application/octet-stream" sparkle:edSignature="/zIZ/hJhj4yiOcvg7cj4Of+ZDCYqGAL/O4dMtCHd1GzcvzsBDcDDuvynL5eCIkSpQEINCbw8RS58E2Mygk13Cw=="/>
 </item>
 </channel>
 </rss>
