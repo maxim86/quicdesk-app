@@ -33,8 +33,17 @@
 <h2>Connect the two</h2>
 <ol>
 <li>On the phone tap Scan the code and point it at the code on the Mac: in QuicDesk Host, under Devices, press Show the code. You do this once. The code is a key to your Mac, so don't share it.</li>
-<li>Tap Connect. On the same network it works right away. From elsewhere, install a private network such as Tailscale on both.</li>
+<li>Tap Connect. On the same network it works right away. For everywhere else, see below.</li>
 </ol>
+
+<h2 id="anywhere">Away from home</h2>
+<p>To reach the Mac over mobile data or another Wi‑Fi, both apps can join your own private network at Tailscale. You need an account there.</p>
+<ol>
+<li>On the Mac, in QuicDesk Host under Devices, press Set up next to Reach this Mac from anywhere, and sign in on the page that opens.</li>
+<li>On the phone, in QuicDesk's settings under Connection, tap Set up Tailscale and sign in with the same account.</li>
+<li>Connect once while the phone is on the Mac's Wi‑Fi. That is how it learns the Mac's new address. After that it works from anywhere.</li>
+</ol>
+<p>Tailscale signs devices out after some months, unless you turn off key expiry for them in its admin console. QuicDesk Host then asks you to sign in again, and you have to be at the Mac to do it.</p>
 
 <h2>Problems</h2>
 <h3>The phone can't find the Mac.</h3>
