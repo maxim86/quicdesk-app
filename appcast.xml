@@ -3,16 +3,16 @@
 <channel>
 <title>QuicDesk</title>
 <item>
-<title>1.11</title>
-<pubDate>Fri, 18 Dec 2026 08:40:33 -0000</pubDate>
-<sparkle:version>202612180839</sparkle:version>
-<sparkle:shortVersionString>1.11</sparkle:shortVersionString>
+<title>1.12</title>
+<pubDate>Fri, 18 Dec 2026 08:51:22 -0000</pubDate>
+<sparkle:version>202612180849</sparkle:version>
+<sparkle:shortVersionString>1.12</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
 <description><![CDATA[<h3>Changed</h3>
 <ul>
-<li>Macs no longer show each other in a circle. A Mac that is shown on another Mac can't show that Mac back, directly or through a third one: the picture, the keys and the sound went round without end, and there was no way out but to quit. The one that asks second is told why and refused; what already runs stays. Both Macs need this version for the full check; an older one is recognised by its name.</li>
+<li>No picture within a picture. While a phone or another Mac shows this Mac, its own windows onto other Macs pause: they disconnect, show a plain paused screen and go on by themselves when that device leaves. Through two Macs the picture was slow, small and compressed twice, and the device at the far end can connect to that Mac itself. A Mac that is being shown elsewhere is no longer let in either.</li>
 </ul>]]></description>
-<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.11/QuicDesk-Mac-1.11-202612180839.zip" length="10402744" type="application/octet-stream" sparkle:edSignature="E390fBQamkoxS8t2RNGgMjlrBXWafTKgMIw0x5O43u8e3MWq4vCE1RPRbWrU1ysjaXW2xt59iRx1930BsYU+Dg=="/>
+<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.12/QuicDesk-Mac-1.12-202612180849.zip" length="10409791" type="application/octet-stream" sparkle:edSignature="2Byn7rQNGmJrEhAqAaifRYUQWvBvgpxBihAvptaz5MHgXMJOKa7WmKt5UjESnHP3mlLatLGhl5qmsNn+uA6FAA=="/>
 </item>
 </channel>
 </rss>
