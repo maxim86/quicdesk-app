@@ -12,45 +12,45 @@
 <h1>QuicDesk Support</h1>
 <p>QuicDesk shows and controls your own Mac from an iPhone or iPad. You need iOS or iPadOS 26 and a Mac with macOS 26, or later.</p>
 
-<p>It is two apps that work together: <b>QuicDesk</b> on the iPhone or iPad, and <b>QuicDesk Host</b> on the Mac. You need both.</p>
+<p>It is two apps that work together: <b>QuicDesk</b> on the iPhone or iPad, and <b>QuicDesk for Mac</b>. You need both. On each device the app is simply called QuicDesk.</p>
 
-<h2 id="mac">On the Mac: QuicDesk Host</h2>
+<h2 id="mac">On the Mac: QuicDesk for Mac</h2>
 <p>Have QuicDesk on your phone already? This is its other half. It's free.</p>
 <ol>
-<li>On the Mac, <a href="https://github.com/maxim86/quicdesk-app/releases/latest">open the download page</a> and click the file that starts with QuicDesk-Host.</li>
-<li>Open the downloaded zip if it didn't unpack by itself, and drag QuicDesk Host to Applications.</li>
+<li>On the Mac, <a href="https://github.com/maxim86/quicdesk-app/releases/latest">open the download page</a> and click the file that starts with QuicDesk-Mac.</li>
+<li>Open the downloaded zip if it didn't unpack by itself, and drag QuicDesk to Applications.</li>
 <li>Open it from Applications. macOS asks whether to open an app from the internet: click Open.</li>
-<li>In its window press Grant next to Screen Recording and Accessibility, and turn QuicDesk Host on in the settings that open. One shows the screen, the other clicks and types. If macOS asks to quit and reopen the app, do so.</li>
+<li>In its window press Grant next to Screen Recording and Accessibility, and turn QuicDesk on in the settings that open. One shows the screen, the other clicks and types. If macOS asks to quit and reopen the app, do so.</li>
 </ol>
 <p>The code for your phone is in its window, under Devices. Later you find the window under the phone icon in the menu bar.</p>
-<p><b>To update it:</b> QuicDesk Host looks for a new version once a day and puts an Update item under its menu bar icon. It installs nothing until you agree. To look at once, choose Check for Updates there. <a href="changes.html">What changed</a></p>
+<p><b>To update it:</b> QuicDesk for Mac looks for a new version once a day and puts an Update item under its menu bar icon. It installs nothing until you agree. To look at once, choose Check for Updates there. <a href="changes.html">What changed</a></p>
 <p>Version 1.0 can't do this yet: quit it from the menu bar icon, download the new one, and replace the one in Applications. Once is enough.</p>
 
 <h2 id="iphone">On the iPhone or iPad: QuicDesk</h2>
-<p>Have QuicDesk Host on your Mac already? This is its other half.</p>
+<p>Have QuicDesk for Mac already? This is its other half.</p>
 <p>QuicDesk is not in the App Store yet. The link will be here as soon as it is.</p>
 
 <h2>Connect the two</h2>
 <ol>
-<li>If the phone and the Mac use the same Apple Account, open QuicDesk on the phone and wait: the Mac shows up by itself, usually within a few minutes. This needs iCloud Keychain on both, and "Skip the code on my own devices" turned on in QuicDesk Host under Devices. It is on from the start on a Mac that first got QuicDesk Host in version 1.6 or later.</li>
-<li>Otherwise tap Scan the code on the phone and point it at the code on the Mac: in QuicDesk Host, under Devices, press Show the code. You do this once. The code is a key to your Mac, so don't share it.</li>
+<li>If the phone and the Mac use the same Apple Account, open QuicDesk on the phone and wait: the Mac shows up by itself, usually within a few minutes. This needs iCloud Keychain on both, and "Skip the code on my own devices" turned on in QuicDesk for Mac under Devices. It is on from the start on a Mac that first got QuicDesk for Mac in version 1.6 or later.</li>
+<li>Otherwise tap Scan the code on the phone and point it at the code on the Mac: in QuicDesk for Mac, under Devices, press Show the code. You do this once. The code is a key to your Mac, so don't share it.</li>
 <li>Tap Connect. On the same network it works right away. For everywhere else, see below.</li>
 </ol>
 
 <h2 id="anywhere">Away from home</h2>
 <p>To reach the Mac over mobile data or another Wi‑Fi, both apps can join your own private network at Tailscale. You need an account there.</p>
 <ol>
-<li>On the Mac, in QuicDesk Host under Devices, press Set up next to Reach this Mac from anywhere, and sign in on the page that opens.</li>
+<li>On the Mac, in QuicDesk for Mac under Devices, press Set up next to Reach this Mac from anywhere, and sign in on the page that opens.</li>
 <li>On the phone, in QuicDesk's settings under Connection, tap Set up Tailscale and sign in with the same account.</li>
 <li>Connect once while the phone is on the Mac's Wi‑Fi. That is how it learns the Mac's new address. After that it works from anywhere.</li>
 </ol>
-<p>Your Macs on Tailscale then show up in QuicDesk under Other Macs, if they have QuicDesk Host 1.9 or newer. If you use Tailscale's own app on the phone instead, only paired Macs do.</p>
-<p>Tailscale signs devices out after some months, unless you turn off key expiry for them in its admin console. QuicDesk Host then asks you to sign in again, and you have to be at the Mac to do it.</p>
+<p>Your Macs on Tailscale then show up in QuicDesk under Other Macs, if they have QuicDesk for Mac 1.9 or newer. If you use Tailscale's own app on the phone instead, only paired Macs do.</p>
+<p>Tailscale signs devices out after some months, unless you turn off key expiry for them in its admin console. QuicDesk for Mac then asks you to sign in again, and you have to be at the Mac to do it.</p>
 
 <h2 id="macs">From one Mac to another</h2>
-<p>A Mac can show another Mac as well. Put QuicDesk Host 1.7 or later on both.</p>
+<p>A Mac can show another Mac as well. Put QuicDesk for Mac 1.7 or later on both.</p>
 <ol>
-<li>Open QuicDesk Host on the Mac you sit at and choose Macs. A Mac on the same Apple Account shows up there by itself, under the same conditions as on a phone. For another one, press Copy pairing link on that Mac, under Devices, after Show the code. Bring the link over and press Paste a pairing link.</li>
+<li>Open QuicDesk on the Mac you sit at and choose Macs. A Mac on the same Apple Account shows up there by itself, under the same conditions as on a phone. For another one, press Copy pairing link on that Mac, under Devices, after Show the code. Bring the link over and press Paste a pairing link.</li>
 <li>Press Connect. The other Mac fills the screen in a Space of its own.</li>
 <li>To go back, swipe with three fingers to the side, or press ⌃⌥⌘ together and let go. The label at the top, with the Mac's name, has the same in a menu, and Disconnect.</li>
 <li>If the other Mac is locked, press Set up Touch ID unlock on its picture and type its password once. From then on your finger opens it. On a Mac without Touch ID, that Mac's own password does.</li>
@@ -59,15 +59,15 @@
 
 <h2>Problems</h2>
 <h3>The phone can't find the Mac.</h3>
-<p>Check that the Mac is awake and QuicDesk Host is running, that both are on the same network, and that Local Network is on for QuicDesk in the phone's Settings.</p>
+<p>Check that the Mac is awake and QuicDesk for Mac is running, that both are on the same network, and that Local Network is on for QuicDesk in the phone's Settings.</p>
 <h3>I see the Mac but can't click or type.</h3>
-<p>On the Mac, open System Settings, Privacy &amp; Security, Accessibility and turn on QuicDesk Host.</p>
+<p>On the Mac, open System Settings, Privacy &amp; Security, Accessibility and turn on QuicDesk.</p>
 
 <h2>Calls on the Mac</h2>
 <h3>How do I use the phone's microphone and camera?</h3>
-<p>Press Install in QuicDesk Host, under Calls, for each and follow what macOS asks. Then turn them on in the phone's QuicDesk settings, and choose QuicDesk Microphone and QuicDesk Camera in the app you call with. The camera works only while QuicDesk is open on the phone's screen.</p>
+<p>Press Install in QuicDesk for Mac, under Calls, for each and follow what macOS asks. Then turn them on in the phone's QuicDesk settings, and choose QuicDesk Microphone and QuicDesk Camera in the app you call with. The camera works only while QuicDesk is open on the phone's screen.</p>
 <h3>I can't hear the other person on the phone.</h3>
-<p>In QuicDesk Host press Install, or Update, under the phone's microphone and speaker, and allow Microphone when macOS asks. QuicDesk Host needs it to pass the call's sound on. In the phone's QuicDesk settings turn on both Play the Mac's sound here and Silence the Mac meanwhile. If it stays silent, set the speaker in the calling app to the system's default.</p>
+<p>In QuicDesk for Mac press Install, or Update, under the phone's microphone and speaker, and allow Microphone when macOS asks. QuicDesk for Mac needs it to pass the call's sound on. In the phone's QuicDesk settings turn on both Play the Mac's sound here and Silence the Mac meanwhile. If it stays silent, set the speaker in the calling app to the system's default.</p>
 <h3>FaceTime shows a black picture.</h3>
 <p>Quit FaceTime and open it again. If that doesn't help, restart the Mac.</p>
 
