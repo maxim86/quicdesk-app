@@ -3,21 +3,16 @@
 <channel>
 <title>QuicDesk Host</title>
 <item>
-<title>1.9</title>
-<pubDate>Thu, 17 Dec 2026 23:05:31 -0000</pubDate>
-<sparkle:version>202612172304</sparkle:version>
-<sparkle:shortVersionString>1.9</sparkle:shortVersionString>
+<title>1.9.1</title>
+<pubDate>Fri, 18 Dec 2026 01:04:19 -0000</pubDate>
+<sparkle:version>202612180100</sparkle:version>
+<sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
 <description><![CDATA[<h3>New</h3>
 <ul>
-<li>QuicDesk on the phone finds this Mac through Tailscale too, under Other Macs. It needs the phone app's version from the same day or later.</li>
-</ul>
-<h3>Fixed</h3>
-<ul>
-<li>Any device that could reach QuicDesk Host over the network could end your session, even without being paired. Now only a paired one can take over.</li>
-<li>A paired Mac could show up as not paired, or not nearby, when the network knew it under a name ending in "(2)".</li>
+<li>Under Macs, this Mac now looks for other Macs with QuicDesk Host on its network and, if Tailscale is set up here, among your devices there. It shows where each paired Mac is right now, and lists the ones that aren't paired yet.</li>
 </ul>]]></description>
-<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.9/QuicDesk-Host-1.9-202612172304.zip" length="10361962" type="application/octet-stream" sparkle:edSignature="T9hsgMW8oqJN448Mlktr2ZizLDOTJo3FEV8R9sR26jyShPwMjSWNXJUiEw0Fshf2aFVHKAZYtiAdAFIEunytCQ=="/>
+<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.9.1/QuicDesk-Host-1.9.1-202612180100.zip" length="10394964" type="application/octet-stream" sparkle:edSignature="EvqrNLWcPCuYABS/+ZotQneO/tnfFOWNnd62qNslsj+SazlQDOKE+/ZaHfvDhLI9DGOr8DSjMz7OCBNzI7PdAw=="/>
 </item>
 </channel>
 </rss>
