@@ -3,16 +3,16 @@
 <channel>
 <title>QuicDesk</title>
 <item>
-<title>1.10</title>
-<pubDate>Fri, 18 Dec 2026 02:15:01 -0000</pubDate>
-<sparkle:version>202612180211</sparkle:version>
-<sparkle:shortVersionString>1.10</sparkle:shortVersionString>
+<title>1.11</title>
+<pubDate>Fri, 18 Dec 2026 08:40:33 -0000</pubDate>
+<sparkle:version>202612180839</sparkle:version>
+<sparkle:shortVersionString>1.11</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
 <description><![CDATA[<h3>Changed</h3>
 <ul>
-<li>QuicDesk Host is now called QuicDesk, like the app on the phone: it has long done more than host. In Applications it renames itself the first time this version starts, and starts once more. Your settings, pairings and permissions stay.</li>
+<li>Macs no longer show each other in a circle. A Mac that is shown on another Mac can't show that Mac back, directly or through a third one: the picture, the keys and the sound went round without end, and there was no way out but to quit. The one that asks second is told why and refused; what already runs stays. Both Macs need this version for the full check; an older one is recognised by its name.</li>
 </ul>]]></description>
-<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.10/QuicDesk-Mac-1.10-202612180211.zip" length="10392168" type="application/octet-stream" sparkle:edSignature="/AqEDi7ZYZrFqyjfi2VvHYRl00dhRHd54oPbfM+YkuAgJqPA6SUfF8uK32nVTo5ueHX269kGf1GmnMMbZbkJBA=="/>
+<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.11/QuicDesk-Mac-1.11-202612180839.zip" length="10402744" type="application/octet-stream" sparkle:edSignature="E390fBQamkoxS8t2RNGgMjlrBXWafTKgMIw0x5O43u8e3MWq4vCE1RPRbWrU1ysjaXW2xt59iRx1930BsYU+Dg=="/>
 </item>
 </channel>
 </rss>
