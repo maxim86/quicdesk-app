@@ -3,20 +3,16 @@
 <channel>
 <title>QuicDesk</title>
 <item>
-<title>1.13</title>
-<pubDate>Fri, 18 Dec 2026 10:33:37 -0000</pubDate>
-<sparkle:version>202612181030</sparkle:version>
-<sparkle:shortVersionString>1.13</sparkle:shortVersionString>
+<title>1.14</title>
+<pubDate>Mon, 21 Dec 2026 20:59:25 -0000</pubDate>
+<sparkle:version>202612212055</sparkle:version>
+<sparkle:shortVersionString>1.14</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-<description><![CDATA[<h3>Fixed</h3>
+<description><![CDATA[<h3>Changed</h3>
 <ul>
-<li>A file the phone had just taken from this Mac could be offered to it again minutes later, as if copied on the Mac anew: the phone's clipboard had travelled back here through the Apple Account's shared clipboard. The Mac now recognises it, and the phone app from the same day keeps such files on its own clipboard only.</li>
-</ul>
-<h3>Changed</h3>
-<ul>
-<li>The log now says how large a file transfer to the phone was and how fast it went.</li>
+<li>The app launcher and Spotlight opened from the phone: this Mac now tells the phone where their panel is, so the picture there stands with the search field at the top of what the keyboard leaves in sight, the results under it. Before, the keyboard simply came up over the picture.</li>
 </ul>]]></description>
-<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.13/QuicDesk-Mac-1.13-202612181030.zip" length="10411444" type="application/octet-stream" sparkle:edSignature="IEgcxtoi7rW51d7+u01TUGLoI0z1sixlaWt7Sug2n59HQTVzmwVaI3zptkMbT1KgKIWxZxRXkVFbxGf5JihNDg=="/>
+<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.14/QuicDesk-Mac-1.14-202612212055.zip" length="10411571" type="application/octet-stream" sparkle:edSignature="Pq6sxwo4+oxLnU43DWS7aKPIRE+6HVnLKtg8Kpx/GYp7mZU1wOCdBtalM34iZeK6AphryBH5/cQwxusrz1H/BQ=="/>
 </item>
 </channel>
 </rss>
