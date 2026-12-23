@@ -3,16 +3,16 @@
 <channel>
 <title>QuicDesk</title>
 <item>
-<title>1.14</title>
-<pubDate>Mon, 21 Dec 2026 20:59:25 -0000</pubDate>
-<sparkle:version>202612212055</sparkle:version>
-<sparkle:shortVersionString>1.14</sparkle:shortVersionString>
+<title>1.15</title>
+<pubDate>Wed, 23 Dec 2026 20:18:59 -0000</pubDate>
+<sparkle:version>202612232015</sparkle:version>
+<sparkle:shortVersionString>1.15</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-<description><![CDATA[<h3>Changed</h3>
+<description><![CDATA[<h3>Fixed</h3>
 <ul>
-<li>The app launcher and Spotlight opened from the phone: this Mac now tells the phone where their panel is, so the picture there stands with the search field at the top of what the keyboard leaves in sight, the results under it. Before, the keyboard simply came up over the picture.</li>
+<li>On some Macs the display made for the phone or iPad could not be captured, and the connection ended with "Display … isn't available to capture". This Mac now shows its own screen instead, so the connection goes through.</li>
 </ul>]]></description>
-<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.14/QuicDesk-Mac-1.14-202612212055.zip" length="10411571" type="application/octet-stream" sparkle:edSignature="Pq6sxwo4+oxLnU43DWS7aKPIRE+6HVnLKtg8Kpx/GYp7mZU1wOCdBtalM34iZeK6AphryBH5/cQwxusrz1H/BQ=="/>
+<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.15/QuicDesk-Mac-1.15-202612232015.zip" length="10413158" type="application/octet-stream" sparkle:edSignature="HWujc8e0H9FnwA/qNRRW7Dar/y5xSr79JP06CHHDEgPmQmmvcsmWOltuUMifjFtVld5/IGDY1Z3da/4LeY/mBw=="/>
 </item>
 </channel>
 </rss>
