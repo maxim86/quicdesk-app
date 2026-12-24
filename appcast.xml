@@ -3,16 +3,16 @@
 <channel>
 <title>QuicDesk</title>
 <item>
-<title>1.17</title>
-<pubDate>Thu, 24 Dec 2026 20:32:56 -0000</pubDate>
-<sparkle:version>202612242028</sparkle:version>
-<sparkle:shortVersionString>1.17</sparkle:shortVersionString>
+<title>1.18</title>
+<pubDate>Thu, 24 Dec 2026 22:41:39 -0000</pubDate>
+<sparkle:version>202612242238</sparkle:version>
+<sparkle:shortVersionString>1.18</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
 <description><![CDATA[<h3>Changed</h3>
 <ul>
-<li>Pairing without a camera: under its picture the Mac now shows six digits. In the app, choose the Mac in the list of Macs and type them. Each set of digits works once.</li>
+<li>Connecting from one Mac to another: a Mac that was found but isn't paired yet can be paired by typing the six digits it shows, without copying its link.</li>
 </ul>]]></description>
-<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.17/QuicDesk-Mac-1.17-202612242028.zip" length="10439745" type="application/octet-stream" sparkle:edSignature="Q1eOtQVx2mXGG8w6Hx+BS5tIkwG19SEPyUMNnxo2GWHX1GPrhbO1TJDhXOSUqBhPYtCSuOD3dxcdhioYOlZUDA=="/>
+<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.18/QuicDesk-Mac-1.18-202612242238.zip" length="10476437" type="application/octet-stream" sparkle:edSignature="JOIlflTjX82BytLzy5wFgCDLby6nm7mwOvZYySc8xid7LK/hWXtcn9G2RIeE7zrd5mW6PP+wtoArdP/ylgsKBQ=="/>
 </item>
 </channel>
 </rss>
