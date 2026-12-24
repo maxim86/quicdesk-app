@@ -3,16 +3,16 @@
 <channel>
 <title>QuicDesk</title>
 <item>
-<title>1.15</title>
-<pubDate>Wed, 23 Dec 2026 20:18:59 -0000</pubDate>
-<sparkle:version>202612232015</sparkle:version>
-<sparkle:shortVersionString>1.15</sparkle:shortVersionString>
+<title>1.16</title>
+<pubDate>Thu, 24 Dec 2026 01:21:35 -0000</pubDate>
+<sparkle:version>202612240116</sparkle:version>
+<sparkle:shortVersionString>1.16</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
 <description><![CDATA[<h3>Fixed</h3>
 <ul>
-<li>On some Macs the display made for the phone or iPad could not be captured, and the connection ended with "Display … isn't available to capture". This Mac now shows its own screen instead, so the connection goes through.</li>
+<li>On a Mac where the phone's own display won't start, the connection no longer ends and starts again in a loop: the Mac shows its own screen after about three seconds.</li>
 </ul>]]></description>
-<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.15/QuicDesk-Mac-1.15-202612232015.zip" length="10413158" type="application/octet-stream" sparkle:edSignature="HWujc8e0H9FnwA/qNRRW7Dar/y5xSr79JP06CHHDEgPmQmmvcsmWOltuUMifjFtVld5/IGDY1Z3da/4LeY/mBw=="/>
+<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.16/QuicDesk-Mac-1.16-202612240116.zip" length="10414303" type="application/octet-stream" sparkle:edSignature="N/IZ29wBjUZ3tS/djx4dJutFbhopgmMGylfGeNexDX0wnnUO1bX77CsAGfYwFuGuKki3G5TCoqpF2MK5ueBWCQ=="/>
 </item>
 </channel>
 </rss>
