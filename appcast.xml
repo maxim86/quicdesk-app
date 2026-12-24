@@ -3,16 +3,16 @@
 <channel>
 <title>QuicDesk</title>
 <item>
-<title>1.16</title>
-<pubDate>Thu, 24 Dec 2026 01:21:35 -0000</pubDate>
-<sparkle:version>202612240116</sparkle:version>
-<sparkle:shortVersionString>1.16</sparkle:shortVersionString>
+<title>1.17</title>
+<pubDate>Thu, 24 Dec 2026 20:32:56 -0000</pubDate>
+<sparkle:version>202612242028</sparkle:version>
+<sparkle:shortVersionString>1.17</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-<description><![CDATA[<h3>Fixed</h3>
+<description><![CDATA[<h3>Changed</h3>
 <ul>
-<li>On a Mac where the phone's own display won't start, the connection no longer ends and starts again in a loop: the Mac shows its own screen after about three seconds.</li>
+<li>Pairing without a camera: under its picture the Mac now shows six digits. In the app, choose the Mac in the list of Macs and type them. Each set of digits works once.</li>
 </ul>]]></description>
-<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.16/QuicDesk-Mac-1.16-202612240116.zip" length="10414303" type="application/octet-stream" sparkle:edSignature="N/IZ29wBjUZ3tS/djx4dJutFbhopgmMGylfGeNexDX0wnnUO1bX77CsAGfYwFuGuKki3G5TCoqpF2MK5ueBWCQ=="/>
+<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.17/QuicDesk-Mac-1.17-202612242028.zip" length="10439745" type="application/octet-stream" sparkle:edSignature="Q1eOtQVx2mXGG8w6Hx+BS5tIkwG19SEPyUMNnxo2GWHX1GPrhbO1TJDhXOSUqBhPYtCSuOD3dxcdhioYOlZUDA=="/>
 </item>
 </channel>
 </rss>
