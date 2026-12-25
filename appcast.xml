@@ -3,16 +3,16 @@
 <channel>
 <title>QuicDesk</title>
 <item>
-<title>1.18</title>
-<pubDate>Thu, 24 Dec 2026 22:41:39 -0000</pubDate>
-<sparkle:version>202612242238</sparkle:version>
-<sparkle:shortVersionString>1.18</sparkle:shortVersionString>
+<title>1.19</title>
+<pubDate>Fri, 25 Dec 2026 22:46:23 -0000</pubDate>
+<sparkle:version>202612252242</sparkle:version>
+<sparkle:shortVersionString>1.19</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-<description><![CDATA[<h3>Changed</h3>
+<description><![CDATA[<h3>Fixed</h3>
 <ul>
-<li>Connecting from one Mac to another: a Mac that was found but isn't paired yet can be paired by typing the six digits it shows, without copying its link.</li>
+<li>With versions 1.17 and 1.18 on the Mac, taps, clicks and typing from the phone or iPad could stop reaching the Mac right after connecting, and the pointer stayed an arrow. They arrive again.</li>
 </ul>]]></description>
-<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.18/QuicDesk-Mac-1.18-202612242238.zip" length="10476437" type="application/octet-stream" sparkle:edSignature="JOIlflTjX82BytLzy5wFgCDLby6nm7mwOvZYySc8xid7LK/hWXtcn9G2RIeE7zrd5mW6PP+wtoArdP/ylgsKBQ=="/>
+<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.19/QuicDesk-Mac-1.19-202612252242.zip" length="10477748" type="application/octet-stream" sparkle:edSignature="HZAMgjWQ/R9D+B72fOJB/td9silEiMy1cVkM9HcEoYUwG1emvYaeB1Atg4mkwLjXAX417EXGQ9d3rLQ69NcZCw=="/>
 </item>
 </channel>
 </rss>
