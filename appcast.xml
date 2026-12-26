@@ -3,16 +3,14 @@
 <channel>
 <title>QuicDesk</title>
 <item>
-<title>1.19</title>
-<pubDate>Fri, 25 Dec 2026 22:46:23 -0000</pubDate>
-<sparkle:version>202612252242</sparkle:version>
-<sparkle:shortVersionString>1.19</sparkle:shortVersionString>
+<title>1.20</title>
+<pubDate>Sat, 26 Dec 2026 02:57:46 -0000</pubDate>
+<sparkle:version>202612260254</sparkle:version>
+<sparkle:shortVersionString>1.20</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-<description><![CDATA[<h3>Fixed</h3>
-<ul>
-<li>With versions 1.17 and 1.18 on the Mac, taps, clicks and typing from the phone or iPad could stop reaching the Mac right after connecting, and the pointer stayed an arrow. They arrive again.</li>
-</ul>]]></description>
-<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.19/QuicDesk-Mac-1.19-202612252242.zip" length="10477748" type="application/octet-stream" sparkle:edSignature="HZAMgjWQ/R9D+B72fOJB/td9silEiMy1cVkM9HcEoYUwG1emvYaeB1Atg4mkwLjXAX417EXGQ9d3rLQ69NcZCw=="/>
+<description><![CDATA[<h3>Changed</h3>
+<ul><li>While the phone's microphone is on, QuicDesk Microphone becomes the Mac's sound input by itself, and the input from before comes back after.</li></ul>]]></description>
+<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.20/QuicDesk-Mac-1.20-202612260254.zip" length="10480159" type="application/octet-stream" sparkle:edSignature="44codQkDUacJfiGDgq9Ngs8WlPVHWjGKU7tCUsEZSuAywQbMr5zp9D2x0P3noXAlya2pdjeenBKNYX37WgePBg=="/>
 </item>
 </channel>
 </rss>
