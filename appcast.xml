@@ -3,14 +3,14 @@
 <channel>
 <title>QuicDesk</title>
 <item>
-<title>1.21</title>
-<pubDate>Sun, 27 Dec 2026 04:51:38 -0000</pubDate>
-<sparkle:version>202612270448</sparkle:version>
-<sparkle:shortVersionString>1.21</sparkle:shortVersionString>
+<title>1.22</title>
+<pubDate>Mon, 28 Dec 2026 01:16:06 -0000</pubDate>
+<sparkle:version>202612280114</sparkle:version>
+<sparkle:shortVersionString>1.22</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-<description><![CDATA[<h3>Fixed</h3>
-<ul><li>A file or text copied on your phone no longer comes back to the phone as something copied on the Mac, and the Mac no longer fetches it before you paste.</li></ul>]]></description>
-<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.21/QuicDesk-Mac-1.21-202612270448.zip" length="10480137" type="application/octet-stream" sparkle:edSignature="QdHbVpuSaIJezvTjPxmcE3sXgUuFVc0O7c9y0FjbPi06LnBDpTG8fiy+cEHzsY/XkQ/lK1f61XnMjZnQ5n8sCQ=="/>
+<description><![CDATA[<h3>Changed</h3>
+<ul><li>Every setting now says under it what it does.</li><li>Display, UI size and what another Mac shows are chosen by small drawings of each way.</li></ul>]]></description>
+<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.22/QuicDesk-Mac-1.22-202612280114.zip" length="10534168" type="application/octet-stream" sparkle:edSignature="7x6KOCqMRDoTNzfpED0CNmNPzmDjTAI42P5tgel+rA9TEPMLTouNQeVwR31RhaaIuoShWC3wLoS0vJDDi2VVCw=="/>
 </item>
 </channel>
 </rss>
