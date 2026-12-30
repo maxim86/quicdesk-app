@@ -3,17 +3,22 @@
 <channel>
 <title>QuicDesk</title>
 <item>
-<title>1.23</title>
-<pubDate>Wed, 30 Dec 2026 02:58:34 -0000</pubDate>
-<sparkle:version>202612300210</sparkle:version>
-<sparkle:shortVersionString>1.23</sparkle:shortVersionString>
+<title>1.24</title>
+<pubDate>Wed, 30 Dec 2026 03:40:28 -0000</pubDate>
+<sparkle:version>202612300338</sparkle:version>
+<sparkle:shortVersionString>1.24</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-<description><![CDATA[<h3>Fixed</h3>
+<description><![CDATA[<h3>Changed</h3>
 <ul>
-<li>Security: this Mac's pairing secret and certificate key are now kept in the keychain, where only QuicDesk can read them. Before, they were files that other programs run by the same user could read. They move by themselves at the first start; your devices stay paired.</li>
-<li>The copied pairing link is marked as a password on the clipboard, so clipboard managers leave it out.</li>
+<li>Every paired device now gets a key of its own. The window lists your paired devices, and you can remove one without unpairing the others. Reset pairing makes a new code and leaves the listed devices paired.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Security: the keys of this Mac's Tailscale connection are kept in the keychain instead of a file.</li>
+<li>Security: the microphone driver's signature is checked before it is installed.</li>
+<li>A file sent from a phone can no longer fill the disk.</li>
 </ul>]]></description>
-<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.23/QuicDesk-Mac-1.23-202612300210.zip" length="10539618" type="application/octet-stream" sparkle:edSignature="3hgvFP5C9GlsVndDHvt25ux5KXA2aybICvKQ6ZoPunE3Sy/rNN5Ot4MQAAej9tDMjn9Fxh3tkotQlaGUU27pBg=="/>
+<enclosure url="https://github.com/maxim86/quicdesk-app/releases/download/mac-1.24/QuicDesk-Mac-1.24-202612300338.zip" length="10577550" type="application/octet-stream" sparkle:edSignature="dhd+auhFmBwJ5G4kQ8D1rF5hDSO3hLY6E5z239Tm3mG75lhO93Q79Ad7Pgb2qvwRtpIhlav00y09HUvz5vTGDQ=="/>
 </item>
 </channel>
 </rss>
