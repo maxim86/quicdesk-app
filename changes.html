@@ -11,6 +11,12 @@
 <h1>QuicDesk for Mac: what changed</h1>
 <p>The newest version is on <a href="https://github.com/maxim86/quicdesk-app/releases/latest">the download page</a>. <a href="./#mac">How to install or update it</a>.</p>
 
+<h2>1.23 (202612300210), December 29, 2026</h2>
+<h3>Fixed</h3>
+<ul>
+<li>Security: this Mac's pairing secret and certificate key are now kept in the keychain, where only QuicDesk can read them. Before, they were files that other programs run by the same user could read. They move by themselves at the first start; your devices stay paired.</li>
+<li>The copied pairing link is marked as a password on the clipboard, so clipboard managers leave it out.</li>
+</ul>
 <h2>1.22 (202612280114), December 27, 2026</h2>
 <h3>Changed</h3>
 <ul><li>Every setting now says under it what it does.</li><li>Display, UI size and what another Mac shows are chosen by small drawings of each way.</li></ul>
